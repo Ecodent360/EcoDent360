@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact &amp; Booking – Ecodent360</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Contact Ecodent360 to book a radiography scan, discuss an implant case or explore partnership opportunities in France, Dubai and international clinics.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrapper site-header-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-icon"></div>
+      <span>Ecodent360</span>
+    </a>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="dentists.html">For Dentists</a>
+        <a href="locations.html">Locations</a>
+        <a href="contact.html" class="nav-cta">Book a Scan</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrapper">
+      <header class="section-header">
+        <p class="section-eyebrow">Contact &amp; Booking</p>
+        <h1 class="section-title">Tell Us What You Need, We Organize the Next Step</h1>
+        <p class="section-subtitle">
+          Use this form to book a radiography appointment, ask a question about an implant
+          case or explore a clinic partnership. The Ecodent360 coordination team will answer
+          as soon as possible.
+        </p>
+      </header>
+
+      <div class="grid grid-cols-2">
+        <!-- INFO COLUMN -->
+        <article class="card">
+          <h2 class="card-title">How We Use Your Message</h2>
+          <p>
+            Your message helps us understand who you are and what you need so we can route
+            your request correctly:
+          </p>
+          <ul>
+            <li><strong>Patients</strong>: radiography booking, information about the journey.</li>
+            <li><strong>Dentists</strong>: case discussion, radiography &amp; planning requests.</li>
+            <li><strong>Clinics</strong>: Ecodent360 partnership and concept deployment.</li>
+          </ul>
+          <p class="text-muted" style="margin-top:0.75rem;">
+            For now this is a demo contact form: it shows how the future booking system
+            will work. When you click “Send message”, the site will confirm the demo
+            submission instead of sending real data.
+          </p>
+
+          <div style="margin-top:1.5rem;">
+            <h3 class="card-title" style="font-size:1rem;">Direct Contact</h3>
+            <div class="footer-links">
+              <span>Paris • Dubai</span>
+              <span>Phone: +33 (0)7 67 28 70 83</span>
+              <span>Email: info@ecodent360.com</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- FORM COLUMN -->
+        <article class="card">
+          <h2 class="card-title">Send Us a Message</h2>
+
+          <!-- data-demo so main.js handles submission -->
+          <form data-demo class="contact-form" novalidate>
+            <div class="grid grid-cols-2" style="gap: 0.75rem;">
+              <div>
+                <label for="name">Full name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+              </div>
+              <div>
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com">
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+33 ...">
+              </div>
+              <div>
+                <label for="role">Who are you? *</label>
+                <select id="role" name="role" required>
+                  <option value="">Please select</option>
+                  <option value="patient">Patient</option>
+                  <option value="dentist">Dentist</option>
+                  <option value="clinic">Clinic / Center</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top:1rem;">
+              <label for="location">Location *</label>
+              <select id="location" name="location" required>
+                <option value="">Please select</option>
+                <option value="paris">Paris / France</option>
+                <option value="dubai">Dubai / UAE</option>
+                <option value="gcc">GCC (outside Dubai)</option>
+                <option value="other">Other country</option>
+              </select>
+            </div>
+
+            <div style="margin-top:1rem;">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" required
+                     placeholder="Book a scan, discuss a case, partnership...">
+            </div>
+
+            <div style="margin-top:1rem;">
+              <label for="message">Your message *</label>
+              <textarea id="message" name="message" rows="5" required
+                        placeholder="Please describe your request: patient case, type of service, preferred dates, etc."></textarea>
+            </div>
+
+            <div style="margin-top:1rem;">
+              <label style="display:flex; align-items:flex-start; gap:0.4rem;">
+                <input type="checkbox" name="has-prescription" value="yes" style="margin-top:0.2rem;">
+                <span>I already have a radiography prescription from my dentist.</span>
+              </label>
+            </div>
+
+            <div style="margin-top:1.2rem; display:flex; justify-content:flex-end;">
+              <button type="submit" class="btn btn-primary">
+                Send message (Demo)
+              </button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrapper footer-inner">
+    <div class="footer-columns">
+      <div>
+        <div class="footer-brand">Ecodent360</div>
+        <p class="text-muted">
+          Digital implantology ecosystem – radiography, planning, guides, implants and crowns
+          in one integrated workflow.
+        </p>
+      </div>
+      <div>
+        <div class="footer-brand">Navigation</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="dentists.html">For Dentists</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-brand">Contact</div>
+        <div class="footer-links">
+          <span>Paris • Dubai</span>
+          <span>Phone: +33 (0)7 67 28 70 83</span>
+          <span>Email: info@ecodent360.com</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> Ecodent360. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
